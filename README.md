@@ -1,2 +1,3 @@
-# marinsayfa-yonlendirme
-marinsayfa.com adresini www.marinsayfa.com adresine yonlendiren tek sayfa
+# marinsayfa.com yönlendirme
+
+marinsayfa.com adresini www.marinsayfa.com adresine yönlendiren tek sayfa.
